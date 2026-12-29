@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pca43957-art.github.io/Glassmorphism-Password-Strength-Checker/sitemap.xml
